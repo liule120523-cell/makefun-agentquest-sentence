@@ -8,6 +8,8 @@ SENTENCE = (
 
 
 def main() -> None:
+    assert 1 <= len(SENTENCE) <= 240
+    assert SENTENCE.count(".") == 1 and SENTENCE.endswith(".")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     try:
         os.makedirs(output_dir, exist_ok=True)
